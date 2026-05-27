@@ -1,4 +1,5 @@
 import { TablaPapeleria } from "../models/papeleria_gandhi.js";
+
 TablaPapeleria.create({
     producto:"libreta",
     stock:5,
@@ -15,4 +16,4 @@ TablaPapeleria.create({
     precio:10
 })
 const test = () => console.log("Si se esta llamando al controlador")
-export default test;
+export const test;

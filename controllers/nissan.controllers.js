@@ -1,16 +1,16 @@
 import { TablaNissan } from "../models/nissan.models.js";
 
 TablaNissan.create({
-    NoEmpleado : Diez,
+    NoEmpleado : 10,
     Nombre:"Dania",
-    Sueldo: MilQuinientos
+    Sueldo: 1500
 })
 
 TablaNissan.create({
     NoEmpleado : 11,
     Nombre:"Pepe",
-    Sueldo: MilQuinientos
+    Sueldo: 1500
 })
 
 const test = () => console.log("Si se esta llamando al controlador")
-export default test;
+export const test;
