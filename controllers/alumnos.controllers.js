@@ -6,4 +6,4 @@ TablaAlumnos.create({
     Materias: "Matematicas"
 })
 
-export const test = () => console.log("Si se esta llamando al cosolador correctamente") //funcion de prueba para verificar que el servidor esta funcionando correctamente
+export const test = () => consolle.log("Si se esta llamando al cosolador correctamente") //funcion de prueba para verificar que el servidor esta funcionando correctamente

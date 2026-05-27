@@ -16,7 +16,7 @@ TablaMetropolitana.create({
     nombre: "Paquita",
     calificacion: 8,
     materias: ["Matematicas"]
-});
+})
 
 const test = () =>
     console.log("Si se esta llamando al controlador");

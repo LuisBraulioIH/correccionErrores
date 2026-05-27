@@ -1,6 +1,6 @@
 import{Schema,model} from "mongoose";//es el esqueleto de la base de datos, es decir, la estructura de los datos que se van a guardar en la base de datos
 
-const EsquemaAlumnos = new Schema({
+const EsquemaAlumnos = new schema({
     nombre:{type:String,required:true},
     calificacion:{type:Number,required:true},
     materias:{type:Array,required:true},
